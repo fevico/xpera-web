@@ -1,7 +1,5 @@
 "use client";
 
-import React from "react";
-
 export function FounderSection() {
   return (
     <section className="founder-section" id="about">

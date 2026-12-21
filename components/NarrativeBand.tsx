@@ -1,7 +1,5 @@
 "use client";
 
-import React from "react";
-
 export function NarrativeBand() {
   return (
     <div className="narrative">

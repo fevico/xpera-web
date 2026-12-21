@@ -1,7 +1,5 @@
 "use client";
 
-import React from "react";
-
 interface HeroProps {
   onOpenModal: (role: "traveler" | "driver") => void;
 }
